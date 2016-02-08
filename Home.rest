@@ -1,0 +1,8 @@
+Welcome to the helloWorld wiki!
+=============================
+
+Does it allow creating some content in reStructuredText and other content in something else ?
+
+The wiki is cool.
+
+
