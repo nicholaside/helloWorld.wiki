@@ -7,3 +7,5 @@ The wiki is cool.
 is there a link to page-two_ ?
 I hope so.
 
+.. _page-two: page-two
+
